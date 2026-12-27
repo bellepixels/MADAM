@@ -12,8 +12,8 @@
     'N:Pacaldo;Maybelle;Serna;Ar.;',
     'FN:Ar. Maybelle Serna Pacaldo',
     'TITLE:Architect',
-    'TEL;TYPE=CELL:+639951807215',
-    'EMAIL:Maypacaldo13@gmail.com',
+    'TEL;TYPE=CELL:09951807215',
+    'EMAIL:bellepixels13@gmail.com',
     'URL:https://www.instagram.com/bellendaaaaa',
     'END:VCARD', ''
   ].join('\r\n');
